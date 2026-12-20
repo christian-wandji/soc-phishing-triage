@@ -1,0 +1,15 @@
+From: "CISA Security Advisories" <alerts@cisa.gov>
+Return-Path: <alerts@cisa.gov>
+To: christian.wandji@company-corp.de
+Subject: Weekly Vulnerability Summary - December 2026
+Authentication-Results: mx.company-corp.de; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello Team,
+
+Please review this week's Known Exploited Vulnerabilities catalog update on our official portal:
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+
+Best regards,
+CISA Cybersecurity Division

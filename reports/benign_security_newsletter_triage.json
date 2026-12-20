@@ -1,0 +1,36 @@
+{
+  "timestamp_utc": "2026-12-20T16:25:55.952834+00:00",
+  "artifact": "samples/benign_security_newsletter.eml",
+  "verdict": {
+    "severity": "LOW",
+    "risk_score": 0,
+    "recommended_action": "No malicious indicators detected; release or close alert as benign."
+  },
+  "headers": {
+    "subject": "Weekly Vulnerability Summary - December 2026",
+    "from": "\"CISA Security Advisories\" <alerts@cisa.gov>",
+    "reply_to": null,
+    "return_path": "<alerts@cisa.gov>",
+    "authentication_results": "mx.company-corp.de; spf=pass; dkim=pass; dmarc=pass"
+  },
+  "detections": [],
+  "mitre_attack": [],
+  "iocs_defanged": {
+    "urls": [
+      "hxxps://www[.]cisa[.]gov/known-exploited-vulnerabilities-catalog"
+    ],
+    "domains": [
+      "www[.]cisa[.]gov"
+    ],
+    "ipv4_addresses": []
+  },
+  "virustotal_enrichment": [
+    {
+      "url_defanged": "hxxps://www[.]cisa[.]gov/known-exploited-vulnerabilities-catalog",
+      "status": "analyzed",
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 57
+    }
+  ]
+}
