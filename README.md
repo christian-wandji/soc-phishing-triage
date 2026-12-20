@@ -107,14 +107,14 @@ Tested on **December 20, 2026** against both a synthetic credential-harvesting p
 ### 1. Live Triage Verdicts (`CRITICAL` vs. `LOW` Baseline)
 Side-by-side CLI execution verifying true-positive phishing detection (7 rules triggered, 11 VirusTotal engines flagging `testsafebrowsing[.]appspot[.]com`) and zero false positives on the CISA baseline sample.
 
-![CLI Triage Verdicts](screenshots/01-triage-verdicts.png)
+![CLI Triage Verdicts](screenshots/01-triage-verdicts.PNG)
 
 ---
 
 ### 2. Structured JSON Incident Report
 Generated report (`reports/phishing_credential_harvest_triage.json`) ready for SIEM ingestion, SOAR ticketing, or Tier 2 analyst handoff—featuring defanged IOCs, MITRE ATT&CK enrichment, and VirusTotal status.
 
-![JSON Triage Report](screenshots/02-json-report.png)
+![JSON Triage Report](screenshots/02-json-report.PNG)
 
 ---
 
